@@ -1,0 +1,53 @@
+{
+    "environment": {
+        "azureDevOpsServerUrl": "http://localhost",
+        "collectionName": "DefaultCollection",
+        "sqlServerInstance": "localhost\\SQLEXPRESS",
+        "collectionDatabaseName": "AzureDevOps_DefaultCollection",
+        "configurationDatabaseName": "AzureDevOps_Configuration",
+        "applicationTierServer": "localhost",
+        "azureDevOpsServerVersion": "2022.2"
+    },
+    "azure": {
+        "entraIdTenantDomain": "yourtenant.onmicrosoft.com",
+        "targetRegion": "WEU",
+        "desiredOrgName": "yourorg",
+        "temporaryImportOrgName": "yourorg-import",
+        "tenantId": "00000000-0000-0000-0000-000000000000",
+        "subscriptionId": "00000000-0000-0000-0000-000000000000",
+        "resourceGroupName": "rg-yourname-migration",
+        "storageAccountName": "yourstorageaccount",
+        "storageContainerName": "migration"
+    },
+    "identity": {
+        "entraIdSignInAccount": "admin@yourtenant.onmicrosoft.com",
+        "organizationOwnerAccount": "admin@yourtenant.onmicrosoft.com"
+    },
+    "tool": {
+        "migratorPath": "tools\\DataMigrationTool\\DataMigrationTool\\Migrator.exe",
+        "sqlPackagePath": "tools\\SqlPackage\\SqlPackage.exe",
+        "tfsConfigPath": "C:\\Program Files\\Azure DevOps Server 2022\\Tools\\TfsConfig.exe"
+    },
+    "dacpac": {
+        "outputPath": "C:\\DACPAC",
+        "fileName": "AzureDevOps_DefaultCollection.dacpac"
+    },
+    "sqlAuth": {
+        "mode": "WindowsIntegrated",
+        "username": "",
+        "password": ""
+    },
+    "sqlAzureVm": {
+        "enabled": false,
+        "publicIp": "",
+        "sqlLogin": "",
+        "sqlPassword": ""
+    },
+    "migration": {
+        "importType": "DryRun",
+        "migrationJsonPath": "C:\\AzureDevOpsMigration\\tools\\DataMigrationTool\\DataMigrationTool\\Logs\\DefaultCollection\\YYYYMMDD_HHMMSS\\import.json"
+    },
+    "export": {
+        "outputPath": "C:\\MigrationExports"
+    }
+}
